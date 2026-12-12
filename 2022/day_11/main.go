@@ -176,7 +176,7 @@ func (monkey *Monkey) parseOperation(operationRaw string) {
 			return inputInt[0] * inputInt[1]
 		}
 
-		panic(fmt.Errorf("Not allowed operation: %s", operator))
+		panic(fmt.Errorf("not allowed operation: %s", operator))
 	}
 }
 

@@ -77,12 +77,13 @@ func part2(data string) string {
 		players := strings.Split(line, " ")
 		player1RPS := player1ToRPS[players[0]]
 		player2RPS := player1RPS
-		if players[1] == "X" {
+		switch players[1] {
+		case "X":
 			// need to lose
 			player2RPS = toLose[player1RPS]
-		} else if players[1] == "Y" {
+		case "Y":
 			// need to draw, do nothing
-		} else {
+		default:
 			// need to win
 			player2RPS = toWin[player1RPS]
 		}

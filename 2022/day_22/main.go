@@ -245,7 +245,7 @@ func (g *Grid) Step(from common.Point, direction Direction) (common.Point, error
 	nextValue, found = g.points[nextPoint]
 
 	if !found {
-		panic(fmt.Errorf("No wrapped point to the right in grid from %#v", from))
+		panic(fmt.Errorf("no wrapped point to the right in grid from %#v", from))
 	}
 
 	if nextValue == "." {
@@ -265,7 +265,7 @@ func NextPoint(from common.Point, direction Direction) common.Point {
 	case RIGHT:
 		return nextPointRight(from)
 	}
-	panic(fmt.Errorf("Unknown direction %#v", direction))
+	panic(fmt.Errorf("unknown direction %#v", direction))
 }
 
 func nextPointLeft(from common.Point) common.Point {
@@ -307,7 +307,7 @@ func (g *Grid) Wrap(from common.Point, direction Direction) common.Point {
 	case RIGHT:
 		return g.wrapRight(from)
 	}
-	panic(fmt.Errorf("Unknown direction %#v", direction))
+	panic(fmt.Errorf("unknown direction %#v", direction))
 }
 
 func (g *Grid) wrapLeft(from common.Point) common.Point {
@@ -356,7 +356,7 @@ func turnRight(direction Direction) Direction {
 	case RIGHT:
 		return DOWN
 	}
-	panic(fmt.Errorf("Unknown direction %#v", direction))
+	panic(fmt.Errorf("unknown direction %#v", direction))
 }
 
 func turnLeft(direction Direction) Direction {
@@ -370,7 +370,7 @@ func turnLeft(direction Direction) Direction {
 	case RIGHT:
 		return UP
 	}
-	panic(fmt.Errorf("Unknown direction %#v", direction))
+	panic(fmt.Errorf("unknown direction %#v", direction))
 }
 
 // =============================================================
@@ -465,7 +465,7 @@ func (g *Grid) NextPointAroundCube(from common.Point, direction Direction) (comm
 	case RIGHT:
 		return g.nextPointAroundCubeRight(from)
 	}
-	panic(fmt.Errorf("Unknown direction %#v", direction))
+	panic(fmt.Errorf("unknown direction %#v", direction))
 }
 
 func (g *Grid) nextPointAroundCubeLeft(from common.Point) (common.Point, Direction) {
@@ -767,7 +767,7 @@ func (g *Grid) NextPointAroundCubeTest(from common.Point, direction Direction) (
 	case RIGHT:
 		return g.nextPointAroundCubeRightTest(from)
 	}
-	panic(fmt.Errorf("Unknown direction %#v", direction))
+	panic(fmt.Errorf("unknown direction %#v", direction))
 }
 
 func (g *Grid) nextPointAroundCubeLeftTest(from common.Point) (common.Point, Direction) {

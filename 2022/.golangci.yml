@@ -1,0 +1,9 @@
+version: "2"
+linters:
+  exclusions:
+    paths:
+      - template
+formatters:
+  exclusions:
+    paths:
+      - template

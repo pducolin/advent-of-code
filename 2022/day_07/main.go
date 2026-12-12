@@ -143,10 +143,7 @@ func parseFileSystem(data string) *filesystem.Directory {
 	}
 
 	// pop back
-	for {
-		if currentDir.Parent == nil {
-			break
-		}
+	for currentDir.Parent != nil {
 		currentDir = currentDir.Parent
 	}
 
